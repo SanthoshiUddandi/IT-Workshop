@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+</head>
+<body>
+    <h1>About Our Project</h1>
+
+    <p>Our project name is TechWorld.</p>
+
+    <p>This website provides basic
+    information about computer
+    software and hardware.</p>
+
+    <h2>Our Team</h2>
+
+    <p>We are a team of 7 members.</p>
+
+    <a href="index.html">Home</a>
+</body>
+</html>
