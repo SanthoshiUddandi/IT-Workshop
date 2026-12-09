@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hardware</title>
+</head>
+<body>
+    <h1>Computer Hardware</h1>
+
+    <p>Hardware refers to the physical
+    parts of a computer.</p>
+
+    <h2>Types of Hardware</h2>
+
+    <ul>
+        <li>Input Devices - Keyboard, Mouse</li>
+        <li>Output Devices - Monitor, Printer</li>
+        <li>Storage Devices - Hard Disk, Pen Drive</li>
+        <li>Processing Device - CPU</li>
+    </ul>
+
+    <a href="index.html">Home</a>
+</body>
+</html>
