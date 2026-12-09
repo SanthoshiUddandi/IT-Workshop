@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You</title>
+</head>
+<body>
+    <h1>Thank You for Visiting!</h1>
+
+    <h2>TechWorld</h2>
+
+    <p>Thank you for visiting our website.</p>
+
+    <p>We hope you learned something
+    new about technology.</p>
+
+    <h3>Keep Learning! Keep Exploring!</h3>
+
+    <a href="index.html">Back to Home</a>
+</body>
+</html>
