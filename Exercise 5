@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Software</title>
+</head>
+<body>
+    <h1>Computer Software</h1>
+
+    <p>Software is a set of programs
+    that tells a computer what to do.</p>
+
+    <h2>Types of Software</h2>
+
+    <ul>
+        <li>System Software</li>
+        <li>Application Software</li>
+        <li>Utility Software</li>
+    </ul>
+
+    <h2>Examples</h2>
+    <p>Windows, MS Word, Google Chrome.</p>
+
+    <a href="index.html">Home</a>
+</body>
+</html>
